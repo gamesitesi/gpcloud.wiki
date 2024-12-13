@@ -1,3 +1,3 @@
-gpcloud(OSCSS) Wikisi'ne hoşgeldin!
-Welcome to gpcloud(OSCSS) Wiki!
-`**OSCSS Nedir?/What is OSCSS?**`
+## gpcloud(OSCSS) Wikisi'ne hoşgeldin!/Welcome to gpcloud(OSCSS) Wiki!
+# 1. # **OSCSS Nedir?/What is OSCSS?**
+OSCSS, (**o**pen **s**ource **c**ode **s**haring **s**ite)_**→**_(**a**çık **k**aynak **k**od **p**aylaşma **s**itesi)Kullanıcıların başkalarıyla kodpaylaşabildiği ve başka kullanıcıların diğer kullanıcıların yaptığı açık kaynaklı kodlara erişebildiği bir platformdur.(ex, GitHub/ör, GitHub)
